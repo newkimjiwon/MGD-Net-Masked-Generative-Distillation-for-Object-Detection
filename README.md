@@ -7,7 +7,7 @@
 
 본 저장소는 YOLO11 객체 탐지 성능을 향상시키기 위한 **마스크 생성 증류(Masked Generative Distillation, MGD)** 기법을 구현합니다. 마스킹된 이미지로 YOLO를 학습시키면서 DINOv2로부터 지식을 증류함으로써, 모델이 맥락으로부터 가려진 영역을 추론하도록 학습하여 높은 신뢰도 탐지 시나리오에서 더 높은 정밀도를 달성합니다.
 
----
+
 
 ## 목차
 
@@ -23,7 +23,7 @@
 - [인용](#인용)
 - [라이선스](#라이선스)
 
----
+
 
 ## 개요
 
@@ -47,7 +47,7 @@
 
 **결론**: **신뢰성과 낮은 오탐지율**이 요구되는 산업 응용 분야에서는 전체 mAP가 약간 낮더라도 MGD가 권장됩니다.
 
----
+
 
 ## 핵심 특징
 
@@ -58,7 +58,7 @@
 - **다양한 출력 형식**: CSV, Markdown, LaTeX 형식으로 제공되는 결과
 - **재현 가능성**: 모든 실험은 `seed=0` 및 `deterministic=True`로 수행
 
----
+
 
 ## 문제 정의
 
@@ -80,7 +80,7 @@ YOLO11은 일반적인 객체 탐지에서 뛰어나지만, 산업 환경에서�
    - **높은 정밀도** (자동 분류를 위한 오탐지 최소화)
    - **안정적인 신뢰도** (신뢰할 수 있는 의사결정)
 
----
+
 
 ## 방법론
 
@@ -138,7 +138,6 @@ L_MGD = MSE(G(F_student_masked), F_teacher_full)
   G = Generation Head
 ```
 
----
 
 ## 실험 결과
 
@@ -214,7 +213,6 @@ Conf=0.4에서:
 ![임계값 비교](5_comparison/visualizations/1_threshold_comparison.png)
 ![Sweet Spot 분석](5_comparison/visualizations/5_sweet_spot_analysis.png)
 
----
 
 ## 설치 방법
 
@@ -254,8 +252,6 @@ MGD-Net-Object-Detection/
         ├── test/
         └── data.yaml
 ```
-
----
 
 ## 사용 방법
 
@@ -307,7 +303,7 @@ python 2_src/analysis/create_visualizations.py
 python 2_src/analysis/create_tables.py
 ```
 
----
+
 
 ## 프로젝트 구조
 
@@ -359,7 +355,7 @@ MGD-Net-Object-Detection/
 └── README.md                       # 본 파일
 ```
 
----
+
 
 ## 향후 연구
 
@@ -392,7 +388,7 @@ MGD 프레임워크를 기반으로 세 가지 연구 방향을 탐색할 계획
 
 **목표**: 50ms 미만의 지연시간으로 NVIDIA Jetson Xavier/Orin에 배포.
 
----
+
 
 ## 인용
 
@@ -409,13 +405,13 @@ MGD 프레임워크를 기반으로 세 가지 연구 방향을 탐색할 계획
 }
 ```
 
----
+
 
 ## 라이선스
 
 본 프로젝트는 **AGPL-3.0 라이선스** 하에 배포됩니다 - 자세한 내용은 [LICENSE](LICENSE) 파일을 참조하세요.
 
----
+
 
 ## 감사의 말
 
@@ -423,7 +419,7 @@ MGD 프레임워크를 기반으로 세 가지 연구 방향을 탐색할 계획
 - **DINOv2**: [Meta AI Research](https://github.com/facebookresearch/dinov2)
 - **데이터셋**: [Fruit Detection Dataset](https://www.kaggle.com/datasets/lakshaytyagi01/fruit-detection) (Kaggle)
 
----
+
 
 ## 연락처
 
@@ -431,7 +427,7 @@ MGD 프레임워크를 기반으로 세 가지 연구 방향을 탐색할 계획
 - **GitHub**: [@newkimjiwon](https://github.com/newkimjiwon)
 - **프로젝트**: [MGD-Net-Object-Detection](https://github.com/newkimjiwon/MGD-Net-Object-Detection)
 
----
+
 
 ## 시스템 사양
 
