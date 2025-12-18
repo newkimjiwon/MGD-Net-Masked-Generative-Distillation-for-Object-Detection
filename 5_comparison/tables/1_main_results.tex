@@ -1,0 +1,19 @@
+% Main Results Comparison Table
+\begin{table}[htbp]
+\centering
+\caption{Performance Comparison: MGD vs Baseline}
+\label{tab:main_results}
+\begin{tabular}{l|ccc|ccc}
+\hline
+\multirow{2}{*}{\textbf{Metric}} & \multicolumn{3}{c|}{\textbf{Default (Conf=0.25)}} & \multicolumn{3}{c}{\textbf{Optimized (Tuned)}} \\
+& Baseline & MGD & $\Delta$ (\%) & Baseline & MGD & $\Delta$ (\%) \\
+\hline
+Precision & 0.701 & 0.649 & -5.2 & 0.778 & 0.767 & -1.1 \\
+Recall & 0.453 & 0.465 & +1.2 & 0.406 & 0.414 & +0.8 \\
+mAP@0.5 & 0.528 & 0.522 & -0.6 & 0.603 & 0.599 & -0.3 \\
+mAP@0.5:0.95 & 0.369 & 0.363 & -0.7 & 0.467 & 0.466 & -0.1 \\
+\hline
+Optimal Conf & - & - & - & 0.45 & 0.40 & - \\
+\hline
+\end{tabular}
+\end{table}
